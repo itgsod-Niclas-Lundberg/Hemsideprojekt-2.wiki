@@ -1,4 +1,4 @@
-Personas här: 
+# Personas här: 
 
 persona 1 Eva förälder, Eva är 34 år och har 2 barn, Viktor och Kalle, just nu är Eva hemma och tar hand om sin nyfödda unge Kalle, Eva är gift med Hans och de båda jobbar på det stora företaget Astra Zeneca på samma avdelning, dom är båda kemister. på fritiden så ägnar familjen mycket tid åt båten eller golf. 
 
@@ -8,8 +8,8 @@ persona 3 Kia elev, Kia är elev på Brunnsängskolan, Kia är 14 år och älska
 
 persona 4 Viktor elev, Viktor är elev på Brunnsängskolan, Viktor är 15 år och går sista året på grundskolan, nu i vinter ska han söka till gymnasiet och hoppas på att han kommer in på någon teknik linje. just nu har Viktor dock problem med skolan och som det ser ut just nu så kommer han inte klara kurserna. han spenderar mesta fritiden åt att åka skateboard, eller snowboard på vintern. 
 
-persona 5 Ida lärare 
+persona 5 Ida lärare, Ida är lärare på Brunnsängskolan och undervisar i både Engelska och religion, Ida är en IT fantast gillar att hålla på med datorer och teknik på fritiden, hon önskar verkligen att skolan skulle ha en egen webbsida där information och läxor, arbeten mm kunde laddas upp, och där de kunde ta närvaro. 
 
-persona 6 janne lärare
+ 
 
 
