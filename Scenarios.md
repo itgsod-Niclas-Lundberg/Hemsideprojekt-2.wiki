@@ -1,1 +1,5 @@
-Scenarios 
+Scenarios: 
+
+Scenario 1: Eva, 34 år är mamma till Viktor 15 år som går på Brunnsängskolan. En dag får Eva ett samtal hem från en lärare på skolan, läraren heter Hasse och är Viktors mentor, han förklarar att det inte går så bra för Viktor i skolan och att han ligger efter i flera viktiga kurser, eftersom Viktor går sista året på skolan så måste han klara av alla kurserna, mamma Eva och Hasse kommer överens om att de ska hålla kontakten och hjälpa Viktor med studierna. När Viktor kommer hem senare så berättar Eva om samtalet med Hasse, tillsammans diskuterar de problemet och kommer fram till en lösning, tillsammans ska de hjälpas åt att klara kurserna, för detta så behöver Eva lätt kunna se Viktor schema och vilka ämnen samt uppgifter som dom har, även Viktor själv behöver detta för att kunna hålla koll på allt, just nu finns ingen bra hemsida för sånt tyvärr så Eva och Viktor behöver det. 
+
+Scenario 2: 
